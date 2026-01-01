@@ -1,0 +1,224 @@
+/**
+ * HarmonyOS 5 Design Tokens
+ * 设计令牌系统 - 定义所有可复用的设计变量
+ * 
+ * 基于 HarmonyOS 5 "和谐美学" 设计理念
+ * - 光构万物主题
+ * - 轻物理设计
+ * - 自然流畅的交互体验
+ */
+
+:root {
+  /* ===== HarmonyOS 5 配色系统 ===== */
+  
+  /* 主色 - 蓝青渐变 (Primary) */
+  --h-primary: #007DFF;
+  --h-primary-light: #4DA6FF;
+  --h-primary-dark: #0066CC;
+  --h-primary-gradient: linear-gradient(135deg, #007DFF 0%, #00C4CC 100%);
+  --h-primary-rgb: 0, 125, 255;
+  
+  /* 强调色 (Secondary/Accent) */
+  --h-secondary: #00C4CC;
+  --h-secondary-light: #33D4DA;
+  --h-secondary-dark: #00A3A9;
+  
+  /* 语义色 (Semantic Colors) */
+  --h-accent-orange: #FF6B35;
+  --h-accent-green: #00B578;
+  --h-accent-red: #FA5151;
+  --h-accent-yellow: #FFC300;
+  --h-accent-purple: #8B5CF6;
+  
+  /* 中性色 - 灰度系统 (Neutral) */
+  --h-gray-900: #1A1A1A;
+  --h-gray-800: #333333;
+  --h-gray-700: #4D4D4D;
+  --h-gray-600: #666666;
+  --h-gray-500: #808080;
+  --h-gray-400: #999999;
+  --h-gray-300: #B3B3B3;
+  --h-gray-200: #E5E5E5;
+  --h-gray-100: #F5F5F5;
+  --h-gray-50: #FAFAFA;
+  
+  /* 背景色 (Background) */
+  --h-bg-primary: #F7F8FA;
+  --h-bg-secondary: #FFFFFF;
+  --h-bg-tertiary: #F0F2F5;
+  --h-bg-elevated: #FFFFFF;
+  --h-bg-secondary-rgb: 255, 255, 255;
+  
+  /* 文字色 (Text) */
+  --h-text-primary: #1A1A1A;
+  --h-text-secondary: #666666;
+  --h-text-tertiary: #999999;
+  --h-text-disabled: #CCCCCC;
+  --h-text-inverse: #FFFFFF;
+  --h-text-link: #007DFF;
+  
+  /* 边框色 (Border) */
+  --h-border-light: #F0F0F0;
+  --h-border-default: #E5E5E5;
+  --h-border-dark: #D9D9D9;
+  
+  /* ===== 字体系统 (Typography) ===== */
+  --h-font-family: "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --h-font-family-mono: "HarmonyOS Sans Mono", "SF Mono", "Monaco", "Consolas", monospace;
+  
+  /* 字号 */
+  --h-font-size-xs: 12px;
+  --h-font-size-sm: 14px;
+  --h-font-size-base: 16px;
+  --h-font-size-lg: 18px;
+  --h-font-size-xl: 20px;
+  --h-font-size-2xl: 24px;
+  --h-font-size-3xl: 32px;
+  --h-font-size-4xl: 40px;
+  --h-font-size-5xl: 48px;
+  
+  /* 字重 */
+  --h-font-weight-light: 300;
+  --h-font-weight-normal: 400;
+  --h-font-weight-medium: 500;
+  --h-font-weight-semibold: 600;
+  --h-font-weight-bold: 700;
+  
+  /* 行高 */
+  --h-line-height-tight: 1.25;
+  --h-line-height-normal: 1.5;
+  --h-line-height-relaxed: 1.75;
+  
+  /* ===== 间距系统 (Spacing - 4px 基准单位) ===== */
+  --h-space-0: 0;
+  --h-space-1: 4px;
+  --h-space-2: 8px;
+  --h-space-3: 12px;
+  --h-space-4: 16px;
+  --h-space-5: 20px;
+  --h-space-6: 24px;
+  --h-space-8: 32px;
+  --h-space-10: 40px;
+  --h-space-12: 48px;
+  --h-space-16: 64px;
+  --h-space-20: 80px;
+  --h-space-24: 96px;
+
+  /* ===== 圆角系统 (Border Radius) ===== */
+  --h-radius-none: 0;
+  --h-radius-sm: 8px;
+  --h-radius-md: 12px;
+  --h-radius-lg: 16px;
+  --h-radius-xl: 24px;
+  --h-radius-2xl: 32px;
+  --h-radius-full: 9999px;
+  
+  /* ===== 阴影系统 (Shadows) ===== */
+  --h-shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --h-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --h-shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --h-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --h-shadow-strong: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --h-shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --h-shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.16);
+  --h-shadow-glow: 0 0 20px rgba(0, 125, 255, 0.3);
+  --h-shadow-glow-primary: 0 0 0 3px rgba(0, 125, 255, 0.15);
+  --h-shadow-glow-error: 0 0 0 3px rgba(250, 81, 81, 0.15);
+  --h-shadow-glow-success: 0 0 0 3px rgba(0, 181, 120, 0.15);
+  --h-shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+  
+  /* ===== 动画变量 (Animation) ===== */
+  --h-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --h-ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --h-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --h-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --h-ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  
+  --h-duration-instant: 100ms;
+  --h-duration-fast: 150ms;
+  --h-duration-normal: 250ms;
+  --h-duration-slow: 400ms;
+  --h-duration-slower: 600ms;
+  
+  /* ===== 毛玻璃效果 (Glass Effect) ===== */
+  --h-glass-bg: rgba(255, 255, 255, 0.72);
+  --h-glass-bg-light: rgba(255, 255, 255, 0.85);
+  --h-glass-bg-heavy: rgba(255, 255, 255, 0.95);
+  --h-glass-blur: blur(20px);
+  --h-glass-blur-light: blur(10px);
+  --h-glass-blur-heavy: blur(40px);
+  --h-glass-border: 1px solid rgba(255, 255, 255, 0.18);
+  --h-glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  
+  /* ===== 层级 (Z-Index) ===== */
+  --h-z-dropdown: 100;
+  --h-z-sticky: 200;
+  --h-z-fixed: 300;
+  --h-z-modal-backdrop: 400;
+  --h-z-modal: 500;
+  --h-z-popover: 600;
+  --h-z-tooltip: 700;
+  --h-z-toast: 800;
+  
+  /* ===== 过渡 (Transitions) ===== */
+  --h-transition-colors: color var(--h-duration-fast) var(--h-ease-out),
+                         background-color var(--h-duration-fast) var(--h-ease-out),
+                         border-color var(--h-duration-fast) var(--h-ease-out);
+  --h-transition-transform: transform var(--h-duration-normal) var(--h-ease-out);
+  --h-transition-shadow: box-shadow var(--h-duration-normal) var(--h-ease-out);
+  --h-transition-all: all var(--h-duration-normal) var(--h-ease-out);
+
+  /* ===== 兼容旧变量 ===== */
+  --primary: var(--h-primary);
+  --primary-hover: var(--h-primary-dark);
+  --secondary: var(--h-secondary);
+  --ink: var(--h-text-primary);
+  --muted: var(--h-text-secondary);
+  --bg: var(--h-bg-primary);
+  --card-bg: var(--h-bg-secondary);
+  --header-bg: #1A1F2E;
+  --header-text: rgba(255, 255, 255, 0.85);
+  --header-active: #FFFFFF;
+  --border: var(--h-border-default);
+  --shadow: var(--h-shadow-soft);
+  --shadow-hover: var(--h-shadow-medium);
+}
+
+/* ===== 深色主题 (Dark Theme) ===== */
+[data-theme="dark"] {
+  --h-bg-primary: #0D0D0D;
+  --h-bg-secondary: #1A1A1A;
+  --h-bg-tertiary: #262626;
+  --h-bg-elevated: #2A2A2A;
+  
+  --h-text-primary: #FFFFFF;
+  --h-text-secondary: #B3B3B3;
+  --h-text-tertiary: #808080;
+  --h-text-disabled: #4D4D4D;
+  
+  --h-border-light: #333333;
+  --h-border-default: #404040;
+  --h-border-dark: #4D4D4D;
+  
+  --h-glass-bg: rgba(30, 30, 30, 0.72);
+  --h-glass-bg-light: rgba(40, 40, 40, 0.85);
+  --h-glass-bg-heavy: rgba(50, 50, 50, 0.95);
+  --h-glass-border: 1px solid rgba(255, 255, 255, 0.08);
+  
+  --h-shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --h-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --h-shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --h-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --h-shadow-strong: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --h-shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --h-shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.6);
+
+  /* 兼容旧变量 */
+  --bg: var(--h-bg-primary);
+  --card-bg: var(--h-bg-secondary);
+  --ink: var(--h-text-primary);
+  --muted: var(--h-text-secondary);
+  --header-bg: #0D0D0D;
+  --shadow: var(--h-shadow-soft);
+  --shadow-hover: var(--h-shadow-medium);
+}

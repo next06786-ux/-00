@@ -1,0 +1,185 @@
+/**
+ * HarmonyOS 5 Utility Classes
+ * 工具类 - 响应式布局和常用样式
+ */
+
+/* ===== 响应式断点 ===== */
+/* xs: 0-479px, sm: 480-767px, md: 768-1023px, lg: 1024-1279px, xl: 1280px+ */
+
+/* ===== 容器 ===== */
+.h-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--h-space-4);
+}
+
+@media (min-width: 768px) {
+  .h-container { padding: 0 var(--h-space-6); }
+}
+
+@media (min-width: 1024px) {
+  .h-container { padding: 0 var(--h-space-8); }
+}
+
+/* ===== Flexbox ===== */
+.h-flex { display: flex; }
+.h-flex-col { flex-direction: column; }
+.h-flex-wrap { flex-wrap: wrap; }
+.h-items-center { align-items: center; }
+.h-items-start { align-items: flex-start; }
+.h-items-end { align-items: flex-end; }
+.h-justify-center { justify-content: center; }
+.h-justify-between { justify-content: space-between; }
+.h-justify-end { justify-content: flex-end; }
+.h-flex-1 { flex: 1; }
+.h-flex-shrink-0 { flex-shrink: 0; }
+
+/* ===== Grid ===== */
+.h-grid { display: grid; }
+.h-grid-cols-1 { grid-template-columns: repeat(1, 1fr); }
+.h-grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+.h-grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+.h-grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+@media (min-width: 480px) {
+  .sm\:h-grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 768px) {
+  .md\:h-grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .md\:h-grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .lg\:h-grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .lg\:h-grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ===== 间距 ===== */
+.h-gap-1 { gap: var(--h-space-1); }
+.h-gap-2 { gap: var(--h-space-2); }
+.h-gap-3 { gap: var(--h-space-3); }
+.h-gap-4 { gap: var(--h-space-4); }
+.h-gap-5 { gap: var(--h-space-5); }
+.h-gap-6 { gap: var(--h-space-6); }
+.h-gap-8 { gap: var(--h-space-8); }
+
+.h-p-0 { padding: 0; }
+.h-p-2 { padding: var(--h-space-2); }
+.h-p-3 { padding: var(--h-space-3); }
+.h-p-4 { padding: var(--h-space-4); }
+.h-p-5 { padding: var(--h-space-5); }
+.h-p-6 { padding: var(--h-space-6); }
+.h-p-8 { padding: var(--h-space-8); }
+
+.h-px-4 { padding-left: var(--h-space-4); padding-right: var(--h-space-4); }
+.h-py-4 { padding-top: var(--h-space-4); padding-bottom: var(--h-space-4); }
+.h-px-6 { padding-left: var(--h-space-6); padding-right: var(--h-space-6); }
+.h-py-6 { padding-top: var(--h-space-6); padding-bottom: var(--h-space-6); }
+
+.h-m-0 { margin: 0; }
+.h-m-auto { margin: auto; }
+.h-mt-4 { margin-top: var(--h-space-4); }
+.h-mt-6 { margin-top: var(--h-space-6); }
+.h-mt-8 { margin-top: var(--h-space-8); }
+.h-mb-4 { margin-bottom: var(--h-space-4); }
+.h-mb-6 { margin-bottom: var(--h-space-6); }
+.h-mb-8 { margin-bottom: var(--h-space-8); }
+
+/* ===== 文字 ===== */
+.h-text-xs { font-size: var(--h-font-size-xs); }
+.h-text-sm { font-size: var(--h-font-size-sm); }
+.h-text-base { font-size: var(--h-font-size-base); }
+.h-text-lg { font-size: var(--h-font-size-lg); }
+.h-text-xl { font-size: var(--h-font-size-xl); }
+.h-text-2xl { font-size: var(--h-font-size-2xl); }
+.h-text-3xl { font-size: var(--h-font-size-3xl); }
+
+.h-font-normal { font-weight: var(--h-font-weight-normal); }
+.h-font-medium { font-weight: var(--h-font-weight-medium); }
+.h-font-semibold { font-weight: var(--h-font-weight-semibold); }
+.h-font-bold { font-weight: var(--h-font-weight-bold); }
+
+.h-text-center { text-align: center; }
+.h-text-left { text-align: left; }
+.h-text-right { text-align: right; }
+
+.h-text-primary { color: var(--h-text-primary); }
+.h-text-secondary { color: var(--h-text-secondary); }
+.h-text-tertiary { color: var(--h-text-tertiary); }
+.h-text-link { color: var(--h-text-link); }
+.h-text-accent { color: var(--h-primary); }
+.h-text-success { color: var(--h-accent-green); }
+.h-text-warning { color: var(--h-accent-orange); }
+.h-text-error { color: var(--h-accent-red); }
+
+/* ===== 背景 ===== */
+.h-bg-primary { background-color: var(--h-bg-primary); }
+.h-bg-secondary { background-color: var(--h-bg-secondary); }
+.h-bg-tertiary { background-color: var(--h-bg-tertiary); }
+.h-bg-gradient { background: var(--h-primary-gradient); }
+
+/* ===== 圆角 ===== */
+.h-rounded-none { border-radius: 0; }
+.h-rounded-sm { border-radius: var(--h-radius-sm); }
+.h-rounded-md { border-radius: var(--h-radius-md); }
+.h-rounded-lg { border-radius: var(--h-radius-lg); }
+.h-rounded-xl { border-radius: var(--h-radius-xl); }
+.h-rounded-full { border-radius: var(--h-radius-full); }
+
+/* ===== 阴影 ===== */
+.h-shadow-none { box-shadow: none; }
+.h-shadow-sm { box-shadow: var(--h-shadow-sm); }
+.h-shadow-md { box-shadow: var(--h-shadow-md); }
+.h-shadow-lg { box-shadow: var(--h-shadow-lg); }
+.h-shadow-xl { box-shadow: var(--h-shadow-xl); }
+
+/* ===== 显示/隐藏 ===== */
+.h-hidden { display: none; }
+.h-block { display: block; }
+.h-inline-block { display: inline-block; }
+
+@media (max-width: 767px) {
+  .md\:h-hidden { display: none; }
+}
+
+@media (min-width: 768px) {
+  .md\:h-block { display: block; }
+  .md\:h-flex { display: flex; }
+}
+
+/* ===== 宽高 ===== */
+.h-w-full { width: 100%; }
+.h-h-full { height: 100%; }
+.h-min-h-screen { min-height: 100vh; }
+
+/* ===== 过渡 ===== */
+.h-transition { transition: var(--h-transition-all); }
+.h-transition-colors { transition: var(--h-transition-colors); }
+.h-transition-transform { transition: var(--h-transition-transform); }
+.h-transition-shadow { transition: var(--h-transition-shadow); }
+
+/* ===== 交互 ===== */
+.h-cursor-pointer { cursor: pointer; }
+.h-select-none { user-select: none; }
+.h-pointer-events-none { pointer-events: none; }
+
+/* ===== 溢出 ===== */
+.h-overflow-hidden { overflow: hidden; }
+.h-overflow-auto { overflow: auto; }
+.h-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ===== 定位 ===== */
+.h-relative { position: relative; }
+.h-absolute { position: absolute; }
+.h-fixed { position: fixed; }
+.h-sticky { position: sticky; }
+.h-inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+.h-top-0 { top: 0; }
+.h-z-10 { z-index: 10; }
+.h-z-50 { z-index: 50; }

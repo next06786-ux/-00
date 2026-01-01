@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Registration</title>
+</head>
+<body>
+    <h1>Test API Registration</h1>
+    <button onclick="testAdminRegister()">Test Admin Registration</button>
+    <button onclick="testJobSeekerRegister()">Test Job Seeker Registration</button>
+    <button onclick="testCompanyRegister()">Test Company Registration</button>
+    <div id="result"></div>
+
+    <script>
+        async function testAdminRegister() {
+            try {
+                const response = await fetch('/api/admin/register', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        username: 'testadmin',
+                        password: 'testpass123'
+                    })
+                });
+                const result = await response.text();
+                document.getElementById('result').innerHTML =
+                    `<h2>Admin Registration Result:</h2>
+                     <p>Status: ${response.status}</p>
+                     <pre>${result}</pre>`;
+            } catch (error) {
+                document.getElementById('result').innerHTML =
+                    `<h2>Error:</h2><p>${error.message}</p>`;
+            }
+        }
+
+        async function testJobSeekerRegister() {
+            try {
+                const response = await fetch('/api/job-seekers/register', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        username: 'testuser',
+                        password: 'testpass123',
+                        name: '测试用户'
+                    })
+                });
+                const result = await response.text();
+                document.getElementById('result').innerHTML =
+                    `<h2>Job Seeker Registration Result:</h2>
+                     <p>Status: ${response.status}</p>
+                     <pre>${result}</pre>`;
+            } catch (error) {
+                document.getElementById('result').innerHTML =
+                    `<h2>Error:</h2><p>${error.message}</p>`;
+            }
+        }
+
+        async function testCompanyRegister() {
+            try {
+                const response = await fetch('/api/enterprise/register', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        companyName: '测试公司',
+                        industry: '软件开发',
+                        address: '测试地址',
+                        username: 'testcompany',
+                        password: 'testpass123'
+                    })
+                });
+                const result = await response.text();
+                document.getElementById('result').innerHTML =
+                    `<h2>Company Registration Result:</h2>
+                     <p>Status: ${response.status}</p>
+                     <pre>${result}</pre>`;
+            } catch (error) {
+                document.getElementById('result').innerHTML =
+                    `<h2>Error:</h2><p>${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>
